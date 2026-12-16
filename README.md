@@ -143,10 +143,6 @@ python -m unittest tests.test_dashboard_snapshots tests.test_cricket_pipeline -v
 - Hyperparameters were not tuned. A validated GBT tuning might overtake logistic regression.
 - Matchup records are descriptive, not predictive: most batter-bowler pairs have fewer than 12 balls.
 
-## Acknowledgements
-
-Built as a team project with **Samaira** (dashboard, API and testing) and **Harsha** (MapReduce, Hive and the ML
-models).
 
 ## Data
 
